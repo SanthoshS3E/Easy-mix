@@ -1,0 +1,121 @@
+.products-page {
+  padding: clamp(24px, 5vw, 60px);
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.products-hero {
+  text-align: center;
+  padding: clamp(24px, 4vw, 48px);
+  border-radius: 28px;
+  background: linear-gradient(135deg, #f1fff2, #e5f7ea);
+  border: 1px solid rgba(46, 125, 50, 0.1);
+  box-shadow: 0 30px 60px rgba(31, 93, 42, 0.12);
+}
+
+.products-hero .eyebrow {
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+.products-hero h1 {
+  color: #13311c;
+  font-size: clamp(28px, 5vw, 42px);
+  margin: 12px 0;
+}
+
+.products-hero p {
+  color: #4c6050;
+  max-width: 640px;
+  margin: 0 auto;
+  font-size: 18px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.product-card {
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 20px 50px rgba(13, 51, 28, 0.12);
+  border: 1px solid rgba(46, 125, 50, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 60px rgba(13, 51, 28, 0.18);
+}
+
+.product-media {
+  position: relative;
+}
+
+.product-media img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 22px;
+}
+
+.price-chip {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  background: rgba(255, 255, 255, 0.92);
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-weight: 600;
+  color: #17401d;
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+}
+
+.product-content h3 {
+  margin: 0;
+  color: #17401d;
+  font-size: 20px;
+}
+
+.product-content p {
+  margin: 8px 0 0;
+  color: #566b57;
+}
+
+.product-content ul {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.product-content li {
+  background: rgba(76, 175, 80, 0.1);
+  color: #1f5d2a;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.product-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.product-actions .btn {
+  flex: 1;
+  min-width: 140px;
+}
